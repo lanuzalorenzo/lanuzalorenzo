@@ -2,7 +2,8 @@
 
 # Hola, soy Lorenzo Lanuza Arellano
 
-**Senior Software Engineer & Software Architect (.NET & Azure) | DevSecOps & Cloud Security**
+**Senior Software Engineer & Architect · .NET & Azure**<br>
+**.NET 10 | Azure | DevSecOps | AppSec (OWASP) | Entra ID | Docker | GitHub Actions**
 
 **In English.** I am a senior software engineer and architect with over 10 years in the .NET and Microsoft Azure ecosystem, specialised in distributed systems, event-driven architectures and high-concurrency microservices. I apply security inside development itself: identity, AppSec and a pipeline with gates that block the merge.
 
