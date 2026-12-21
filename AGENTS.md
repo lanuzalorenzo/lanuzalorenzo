@@ -23,4 +23,4 @@ Los enlaces relativos y sus anclas los comprueba la acción compartida de [`core
 
 ## Commits
 
-Formato: `type(scope): imperative summary in English`. Scopes: `profile`, `repo`. Tipos: `feat`, `fix`, `docs`, `refactor`, `chore`. Asunto imperativo, conciso y en inglés.
+Formato: `type(scope): imperative summary in English`. Scopes: `profile`, `deps`, `repo`. Tipos: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`. Asunto imperativo, conciso y en inglés. El título de la PR y el commit de squash siguen el mismo formato; Dependabot se normaliza a `chore(deps): bump ...`.
