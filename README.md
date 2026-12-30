@@ -1,20 +1,14 @@
-<p align="center">
-  <img src="assets/iconos/perfil.svg" width="64" alt="Icono del perfil de GitHub">
-</p>
+<img src="assets/iconos/perfil.svg" width="64" alt="Icono del perfil de GitHub">
 
-<h1 align="center">Hola, soy Lorenzo Lanuza Arellano</h1>
+# Hola, soy Lorenzo Lanuza Arellano
 
-<p align="center">
-  <strong>Senior Software Engineer &amp; Architect · .NET &amp; Azure</strong><br>
-  .NET 10 · Azure · DevSecOps · AppSec (OWASP, CVSS) · Entra ID · Docker · GitHub Actions
-</p>
+**Senior Software Engineer & Architect · .NET & Azure**<br>
+**.NET 10 · Azure · DevSecOps · AppSec (OWASP, CVSS) · Entra ID · Docker · GitHub Actions**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lanuzalorenzo"><img src="https://img.shields.io/badge/LinkedIn-Lorenzo%20Lanuza-0e2a47?style=for-the-badge&amp;labelColor=07131e&amp;logo=linkedin&amp;logoColor=38bdf8" alt="LinkedIn de Lorenzo Lanuza"></a>
-  <a href="https://lanuzalorenzo.github.io"><img src="https://img.shields.io/badge/Web-lanuzalorenzo.github.io-0e2a47?style=for-the-badge&amp;labelColor=07131e&amp;logo=githubpages&amp;logoColor=38bdf8" alt="Web personal"></a>
-  <a href="https://lanuzalorenzo.github.io/assets/cv/lanuza-lorenzo-cv.pdf"><img src="https://img.shields.io/badge/CV-Descargar%20PDF-0e2a47?style=for-the-badge&amp;labelColor=07131e&amp;logo=adobeacrobatreader&amp;logoColor=38bdf8" alt="CV ATS en PDF"></a>
-  <a href="mailto:lanuzalorenzo@gmail.com"><img src="https://img.shields.io/badge/Email-lanuzalorenzo%40gmail.com-0e2a47?style=for-the-badge&amp;labelColor=07131e&amp;logo=gmail&amp;logoColor=38bdf8" alt="Correo electrónico"></a>
-</p>
+[![LinkedIn de Lorenzo Lanuza](https://img.shields.io/badge/LinkedIn-Lorenzo%20Lanuza-0e2a47?style=for-the-badge&labelColor=07131e&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/lanuzalorenzo)
+[![Web personal](https://img.shields.io/badge/Web-lanuzalorenzo.github.io-0e2a47?style=for-the-badge&labelColor=07131e&logo=githubpages&logoColor=38bdf8)](https://lanuzalorenzo.github.io)
+[![CV ATS en PDF](https://img.shields.io/badge/CV-Descargar%20PDF-0e2a47?style=for-the-badge&labelColor=07131e&logo=adobeacrobatreader&logoColor=38bdf8)](https://lanuzalorenzo.github.io/assets/cv/lanuza-lorenzo-cv.pdf)
+[![Correo electrónico](https://img.shields.io/badge/Email-lanuzalorenzo%40gmail.com-0e2a47?style=for-the-badge&labelColor=07131e&logo=gmail&logoColor=38bdf8)](mailto:lanuzalorenzo@gmail.com)
 
 **Ingeniero de software senior y arquitecto (.NET y Azure) que construye con seguridad aplicada.** Llevo más de 10 años en el ecosistema **.NET y Microsoft Azure**, especializado en sistemas distribuidos, arquitecturas orientadas a eventos (EDA) y microservicios de alta concurrencia. Aplico la seguridad dentro del propio desarrollo: identidad, AppSec (seguridad de las aplicaciones) y una pipeline con gates (comprobaciones obligatorias) que bloquean el merge.
 
